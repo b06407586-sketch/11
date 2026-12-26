@@ -1,1 +1,91 @@
+[LUNES]
+04:00 - 05:20 | Marandu Ko’êmboyve | Nacionales.
+05:20 - 09:00 | Día a Día | Informativos.
+09:00 - 11:30 | Vive la Vida | Nacionales.
+11:30 - 13:30 | Meridiano Informativo | Informativos.
+13:30 - 15:00 | Todo por mi familia | Novelas.
+15:00 - 17:00 | Vive la Tarde | Nacionales.
+17:00 - 19:00 | Leylifer | Novelas.
+19:00 - 21:00 | Telediario | Informativos.
+21:00 - 22:00 | Vale Todo | Novelas (Estreno).
+22:00 - 00:30 | Karsu: La Fuerza de una Madre | Novelas (Estreno).
+00:30 - HH:MM | E40 - Escuchá, Compartí, Mirá | Nacionales.
+
+[MARTES]
+04:00 - 05:20 | Marandu Ko’êmboyve | Nacionales.
+05:20 - 09:00 | Día a Día | Informativos.
+09:00 - 11:30 | Vive la Vida | Nacionales.
+11:30 - 13:30 | Meridiano Informativo | Informativos.
+13:30 - 15:00 | Todo por mi familia | Novelas.
+15:00 - 17:00 | Vive la Tarde | Nacionales.
+17:00 - 19:00 | Leylifer | Novelas.
+19:00 - 21:00 | Telediario | Informativos.
+21:00 - 22:00 | Vale Todo | Novelas (Estreno).
+22:00 - 23:00 | Karsu: La Fuerza de una Madre | Novelas (Estreno).
+23:00 - 00:30 | Bajo Presión Quinta Temporada | Internacionales.
+00:30 - HH:MM | E40 - Escuchá, Compartí, Mirá | Nacionales.
+
+[MIERCOLES]
+04:00 - 05:20 | Marandu Ko’êmboyve | Nacionales.
+05:20 - 09:00 | Día a Día | Informativos.
+09:00 - 11:30 | Vive la Vida | Nacionales.
+11:30 - 13:30 | Meridiano Informativo | Informativos.
+13:30 - 15:00 | Todo por mi familia | Novelas.
+15:00 - 17:00 | Vive la Tarde | Nacionales.
+17:00 - 19:00 | Leylifer | Novelas.
+19:00 - 21:00 | Telediario | Informativos.
+21:00 - 22:00 | Vale Todo | Novelas (Estreno).
+22:00 - 23:00 | Karsu: La Fuerza de una Madre | Novelas (Estreno).
+23:00 - 00:30 | Bajo Presión Quinta Temporada | Internacionales.
+00:30 - HH:MM | E40 - Escuchá, Compartí, Mirá | Nacionales.
+
+[JUEVES]
+04:00 - 05:20 | Marandu Ko’êmboyve | Nacionales.
+05:20 - 09:00 | Día a Día | Informativos.
+09:00 - 11:30 | Vive la Vida | Nacionales.
+11:30 - 13:30 | Meridiano Informativo | Informativos.
+13:30 - 15:00 | Todo por mi familia | Novelas.
+15:00 - 17:00 | Vive la Tarde | Nacionales.
+17:00 - 19:00 | Leylifer | Novelas.
+19:00 - 21:00 | Telediario | Informativos.
+21:00 - HH:MM | Vale Todo | Novelas (Estreno).
+
+[VIERNES]
+04:00 - 05:20 | Marandu Ko’êmboyve | Nacionales.
+05:20 - 09:00 | Día a Día | Informativos.
+09:00 - 11:30 | Vive la Vida | Nacionales.
+11:30 - 13:30 | Meridiano Informativo | Informativos.
+13:30 - 15:00 | Todo por mi familia | Novelas.
+15:00 - 17:00 | Vive la Tarde | Nacionales.
+17:00 - 19:00 | Leylifer | Novelas.
+19:00 - 21:00 | Telediario | Informativos.
+21:00 - HH:MM | Vale Todo | Novelas (Estreno).
+
+[SABADO]
+06:00 - 10:00 | La Lupa | Informativos.
+10:00 - 11:00 | Los Simpson | Internacionales.
+11:00 - 12:00 | Arriba el Finde | Nacionales.
+12:00 - 13:30 | Meridiano Informativo - Sábados | Informativos.
+13:30 - 14:30 | Franja Dragon Ball | Internacionales.
+14:30 - 16:15 | Babe, el puerquito valiente | Internacionales.
+16:15 - 18:00 | Minions: Nace un Villano | Internacionales.
+18:00 - 19:50 | Salvando a Santa | Internacionales.
+19:50 - 21:00 | Telediario Sábados | Informativos.
+21:00 - 23:45 | El Conejo | Nacionales.
+23:45 - HH:MM | New Amsterdam: Un hospital de esperanza | Novelas.
+
+[DOMINGO]
+05:30 - 06:00 | Esto dice la Iglesia | Nacionales.
+06:00 - 07:00 | Mba’éichapa | Nacionales.
+07:00 - 08:15 | Misa de Caacupé | Nacionales.
+08:15 - 11:00 | La Lupa | Informativos.
+11:00 - 12:00 | Arriba el Finde | Nacionales.
+12:00 - 14:00 | Tereré Jeré | Nacionales.
+14:00 - 15:00 | Franja Dragon Ball | Internacionales.
+15:00 - 17:00 | Alerta extrema | Internacionales.
+17:00 - 19:30 | Duro de matar 2 | Internacionales.
+19:30 - 20:30 | Cobra Kai | Internacionales.
+20:30 - 22:00 | Políticamente Yncorrecto | Informativos.
+22:00 - 23:00 | Fútbol a lo Grande | Informativos.
+23:00 - HH:MM | Princesa Valiente | Novelas.
 
